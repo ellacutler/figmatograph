@@ -1,0 +1,22 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="120" height="120" rx="16" fill="#1E1E1E"/>
+
+  <!-- Connectors (drawn first so they're behind nodes) -->
+  <line x1="28" y1="46" x2="38" y2="54" stroke="#666666" stroke-width="2"/>
+  <line x1="28" y1="74" x2="38" y2="66" stroke="#666666" stroke-width="2"/>
+
+  <!-- Graph nodes (smaller) -->
+  <circle cx="24" cy="42" r="9" fill="#FF7262"/>
+  <circle cx="24" cy="78" r="9" fill="#FFC470"/>
+  <circle cx="44" cy="60" r="9" fill="#FF7262"/>
+
+  <!-- Arrow -->
+  <path d="M56 60 L64 60" stroke="#888888" stroke-width="2" stroke-linecap="round"/>
+  <path d="M61 56 L66 60 L61 64" stroke="#888888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- Compact </> tag -->
+  <path d="M78 50 L72 60 L78 70" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M86 48 L83 72" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M94 50 L100 60 L94 70" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

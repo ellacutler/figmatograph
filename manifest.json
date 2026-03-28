@@ -1,0 +1,14 @@
+{
+  "name": "FigJam to Prompt",
+  "id": "1617688127845045309",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "capabilities": [],
+  "enableProposedApi": false,
+  "documentAccess": "dynamic-page",
+  "editorType": ["figjam"],
+  "networkAccess": {
+    "allowedDomains": ["none"]
+  }
+}
